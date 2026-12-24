@@ -1,6 +1,7 @@
-# Keep local QR studio & generated personal QR files out of public git repo
+# Keep local QR studio & generated personal QR/print files out of public git repo
 qr-studio.html
-karina-qr.*
+print-card-bw.html
+karina-qr*
 *.png
 *.svg
 .DS_Store

@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#0F2430" />
-  <title>A Christmas Surprise</title>
-  <meta name="description" content="One last Christmas surprise hidden inside your box." />
+  <title>С Рождеством — A Christmas Surprise</title>
+  <meta name="description" content="Погоди, это ещё не всё — один секретный подарок спрятан внутри." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,100,1,500;0,9..144,100,1,700;1,9..144,100,1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
   <style>
     :root {
       --sky-top: #0C1C27;
@@ -44,7 +44,7 @@
       min-height: 100%;
       background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 56%, var(--sky-low) 100%);
       color: var(--icing);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
@@ -109,9 +109,9 @@
     }
 
     .display {
-      font-family: 'Fraunces', Georgia, serif;
-      font-variation-settings: "SOFT" 100, "WONK" 1;
-      letter-spacing: -0.02em;
+      font-family: 'Yeseva One', Georgia, serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
       margin: 0;
     }
 
@@ -137,9 +137,9 @@
     }
 
     .welcome-headline {
-      font-size: clamp(40px, 11vw, 54px);
-      line-height: 1.02;
-      font-weight: 700;
+      font-size: clamp(36px, 10vw, 48px);
+      line-height: 1.08;
+      font-weight: 400;
       color: var(--icing);
       text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
       margin-bottom: 14px;
@@ -168,8 +168,8 @@
       padding: 17px 28px;
       background: linear-gradient(180deg, #CC3339 0%, var(--cranberry) 55%, var(--cranberry-dark) 100%);
       color: var(--icing);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 16px;
+      font-family: 'Golos Text', sans-serif;
+      font-size: 15.5px;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -295,9 +295,9 @@
       display: grid;
       place-items: center;
       color: var(--gold);
-      font-family: 'Fraunces', Georgia, serif;
+      font-family: 'Yeseva One', Georgia, serif;
       font-size: 22px;
-      font-weight: 700;
+      font-weight: 400;
       z-index: 2;
       opacity: 0;
       transform: translateY(10px);
@@ -409,9 +409,8 @@
       white-space: pre-line;
     }
     .reveal-signoff {
-      font-family: 'Fraunces', Georgia, serif;
-      font-style: italic;
-      font-size: 20px;
+      font-family: 'Yeseva One', Georgia, serif;
+      font-size: 19px;
       color: var(--gold);
     }
 
@@ -513,11 +512,11 @@
       margin-bottom: 2px;
     }
     .detail-v {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 20px;
-      font-weight: 700;
+      font-family: 'Yeseva One', Georgia, serif;
+      font-size: 19px;
+      font-weight: 400;
       color: var(--spruce);
-      line-height: 1.15;
+      line-height: 1.18;
     }
     .ticket-address {
       font-size: 13px;
@@ -583,7 +582,7 @@
       color: var(--icing);
       border-radius: 9px;
       padding: 7px 11px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Golos Text', sans-serif;
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
@@ -608,7 +607,7 @@
       background: none;
       border: none;
       color: rgba(250, 245, 234, 0.68);
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Golos Text', sans-serif;
       font-size: 14px;
       font-weight: 500;
       padding: 10px 16px;
@@ -671,15 +670,15 @@
         <path d="M62.2 71.5L53.5 73L54.2 77.8C55.2 79.2 57.5 79.8 59.8 79C61.8 78.2 62.8 75.5 62.2 71.5Z" fill="#FAF5EA"/>
       </svg>
 
-      <h1 class="display welcome-headline">Merry Christmas,<br><span id="welcome-name">My Love</span></h1>
+      <h1 class="display welcome-headline">С Рождеством,<br><span id="welcome-name">My Love</span></h1>
       <p class="welcome-copy">
-        Santa tucked one last gift into your box. Glide through the snow to catch 12 festive treats and unlock the envelope.
+        Погоди, Санта спрятал в коробке ещё один секрет (и нет, Нюша его пока не утащила). Поймай 12 праздничных вкусняшек, чтобы открыть конверт!
       </p>
     </div>
 
     <div class="welcome-bottom">
-      <button id="btn-start" class="primary-cta" type="button">Start the sleigh</button>
-      <div class="cta-note">Drag left and right to glide on the Reformer</div>
+      <button id="btn-start" class="primary-cta" type="button">Погнали — Start the sleigh</button>
+      <div class="cta-note">Осторожно: возможен приступ пилатеса и печенья</div>
     </div>
   </section>
 
@@ -696,12 +695,12 @@
       </div>
     </div>
 
-    <div class="game-coach" id="game-coach">Slide your finger anywhere to glide</div>
+    <div class="game-coach" id="game-coach">Веди пальцем по экрану — Slide to glide</div>
   </section>
 
   <!-- ================= LAYER 3: WAX-SEALED ENVELOPE ================= -->
   <section id="layer-envelope" class="layer">
-    <h2 class="display envelope-prompt">All 12 treats caught</h2>
+    <h2 class="display envelope-prompt">Все 12 пойманы!</h2>
     <button id="envelope-btn" class="envelope-btn" type="button" aria-label="Break wax seal and open gift">
       <div class="envelope-ticket-peek">The Landing</div>
       <div class="envelope-body">
@@ -714,17 +713,17 @@
         </svg>
       </div>
     </button>
-    <p class="envelope-hint">Tap the crimson wax seal to open your gift</p>
+    <p class="envelope-hint">Тапни по сургучной печати — обещаем, там не ещё одни носки</p>
   </section>
 
   <!-- ================= LAYER 4: BIG REVEAL ================= -->
   <section id="layer-reveal" class="layer">
     <header class="reveal-header">
-      <h1 class="display">Merry Christmas,<br><span id="reveal-name">My Love</span></h1>
+      <h1 class="display">С Рождеством,<br><span id="reveal-name">My Love</span></h1>
       <p id="personal-note" class="reveal-message">
-        You deserve time that’s completely yours—to breathe, stretch, move, and feel amazing. Here’s to three months of calm mornings and strong cores at The Landing.
+        Чтобы твои новые grip socks не скучали в шкафу (и чтобы Нюша до них не добралась) — держи 3 месяца пилатеса в The Landing! Время только для себя: дышать, тянуться, качать кор и кайфовать. Merry Christmas!
       </p>
-      <div id="reveal-signoff" class="reveal-signoff">With all my love</div>
+      <div id="reveal-signoff" class="reveal-signoff">С любовью, Merry Christmas</div>
     </header>
 
     <!-- Vintage Perforated Christmas Ticket -->
@@ -732,7 +731,7 @@
       <div class="ticket-top">
         <div class="ticket-place">Cranleigh High Street, Surrey</div>
         <h2 class="display ticket-studio">The Landing</h2>
-        <div class="ticket-plan">Landing 4 Membership</div>
+        <div class="ticket-plan">Landing 4 Membership — твой абонемент</div>
       </div>
 
       <div class="ticket-seam" aria-hidden="true">
@@ -742,19 +741,19 @@
       <div class="ticket-bottom">
         <div class="ticket-details">
           <div>
-            <div class="detail-k">Duration</div>
-            <div class="detail-v">3 months</div>
+            <div class="detail-k">Срок / Duration</div>
+            <div class="detail-v">3 месяца</div>
           </div>
           <div>
-            <div class="detail-k">Allowance</div>
+            <div class="detail-k">Занятия / Plan</div>
             <div class="detail-v">4 classes / mo</div>
           </div>
           <div>
-            <div class="detail-k">Included</div>
+            <div class="detail-k">Включено / Classes</div>
             <div class="detail-v">Reformer &amp; Mat</div>
           </div>
           <div>
-            <div class="detail-k">Also open to</div>
+            <div class="detail-k">А ещё / Plus</div>
             <div class="detail-v">Hot Pilates</div>
           </div>
         </div>
@@ -767,8 +766,8 @@
 
     <!-- Member Login Details -->
     <div class="access-section">
-      <h2 class="display access-heading">Your studio login</h2>
-      <p class="access-sub">Your account is already set up so you can book your first session whenever you’re ready.</p>
+      <h2 class="display access-heading">Доступ в личный кабинет</h2>
+      <p class="access-sub">Аккаунт уже готов — можно сразу выбрать своё первое занятие.</p>
 
       <div class="cred-line" id="email-row">
         <div class="cred-info">
@@ -782,7 +781,7 @@
 
       <div class="cred-line" id="pass-row">
         <div class="cred-info">
-          <div class="cred-k">Password</div>
+          <div class="cred-k">Пароль / Password</div>
           <div class="cred-v" id="cred-pass">••••••••••••</div>
         </div>
         <div class="cred-btns">
@@ -792,15 +791,15 @@
       </div>
 
       <p class="access-tip" id="vault-tip">
-        You can book straight from the button below, or download the bsport app and sign in with these details.
+        Записываться можно прямо по кнопке ниже или через приложение bsport — просто введи этот логин и пароль.
       </p>
 
       <a id="booking-link" class="primary-cta" style="max-width:none;" href="https://www.thelandingpilates.co.uk/reformer-pilates-cranleigh#book" target="_blank" rel="noopener noreferrer">
-        Book your first class
+        Записаться на первое занятие
       </a>
     </div>
 
-    <button id="btn-replay" class="replay-link" type="button">Play the snowglobe game again</button>
+    <button id="btn-replay" class="replay-link" type="button">Спасти пряники ещё раз / Play again</button>
   </section>
 
   <script>
@@ -809,12 +808,12 @@
        ===================================================================== */
     const DEFAULT_CONFIG = {
       name: "My Love",
-      from: "With all my love",
-      message: "You deserve time that’s completely yours—to breathe, stretch, move, and feel amazing. Here’s to three months of calm mornings and strong cores at The Landing.",
+      from: "С любовью, Merry Christmas",
+      message: "Чтобы твои новые grip socks не скучали в шкафу (и чтобы Нюша до них не добралась) — держи 3 месяца пилатеса в The Landing! Время только для себя: дышать, тянуться, качать кор и кайфовать. Merry Christmas!",
       email: "your-email@example.com",
       password: "your-password-here",
       bookingUrl: "https://www.thelandingpilates.co.uk/reformer-pilates-cranleigh#book",
-      tip: "You can book straight from the button below, or download the bsport app and sign in with these details."
+      tip: "Записываться можно прямо по кнопке ниже или через приложение bsport — просто введи этот логин и пароль."
     };
 
     function decodeBase64Url(str) {
@@ -1654,7 +1653,12 @@
             riderBounce = 1;
             villageGlow = Math.min(1, 0.25 + (caught / GOAL) * 0.75);
             burst(t.x, railY - 30, 18, false);
-            popups.push({ x: t.x, y: railY - 56, text: caught % 4 === 0 ? "Star lit!" : "+1", life: 1 });
+            const funWords = ["Ням!", "Опа!", "Красота!", "Yum!", "Core power!", "Ловко!", "Пряник мой!", "Огонь!"];
+            const starWords = ["Звезда! ★", "Огонь! ★", "Королева реформера! ★"];
+            let popText = funWords[caught % funWords.length];
+            if (t.kind === "sock") popText = "Носок спасён!";
+            if (caught % 4 === 0) popText = starWords[Math.min(2, Math.floor(caught / 4) - 1)];
+            popups.push({ x: t.x, y: railY - 56, text: popText, life: 1 });
             updateHUD();
 
             if (caught % 4 === 0) {
@@ -1683,7 +1687,7 @@
         if (pop.life > 0) {
           ctx.save();
           ctx.globalAlpha = pop.life;
-          ctx.font = "700 16px 'Fraunces', Georgia, serif";
+          ctx.font = "400 17px 'Yeseva One', Georgia, serif";
           ctx.textAlign = "center";
           ctx.fillStyle = "#F0C563";
           ctx.fillText(pop.text, pop.x, pop.y);
@@ -1843,7 +1847,7 @@
         document.execCommand("copy");
         ta.remove();
       }
-      btn.textContent = "Copied";
+      btn.textContent = "Скопировано";
       btn.classList.add("done");
       setTimeout(() => {
         btn.textContent = "Copy";
